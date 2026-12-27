@@ -1576,6 +1576,13 @@ div[style*="width:58mm"], figure[style*="width:58mm"] { width: 40% !important; }
   .s-edit figure.side { width: 60mm !important; }
   .s-music .mfig { max-width: 440px !important; } .s-music .mfig.fr { width: 45mm !important; }
 }
+/* 넓은 화면: 글 옆에 띄운 그림과 글 사이 여백(기본 오버라이드가 figure의 좌우 여백을 지워 글자가 사진에 붙던 것, 12/27 밤 발행인 지적) */
+@media (min-width:641px) {
+  .s-edit figure.side { margin: 6px 0 12px 26px !important; }
+  .s-feat figure.fr { margin: 6px 0 12px 26px !important; } .s-feat figure.fl { margin: 6px 26px 12px 0 !important; }
+  .s-music .mfig.fr { margin: 6px 0 12px 26px !important; }
+}
+@media (min-width:641px) { .s-music .mfig.fr { float: right !important; } }
 
 </style>
 </head>
